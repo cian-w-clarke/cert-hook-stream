@@ -1,0 +1,1 @@
+Pre-push git hook script reading host targets from env vars, skipping # comment lines, and emitting SSL certificate expiry timestamps as NDJSON.
