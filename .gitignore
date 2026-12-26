@@ -1,0 +1,7 @@
+# cert-hook-stream (cian-w-clarke) local ignores
+.env
+data/
+*.swo
+tmp/
+.pytest_cache/
+.vscode/
